@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "987250671112",
+    "project_id": "practica-8-moviles",
+    "storage_bucket": "practica-8-moviles.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987250671112:android:df2a43c428c6ebd4919bbd",
+        "android_client_info": {
+          "package_name": "mx.itson.practica8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv7uQJNIr7cxx4YNpACZY0Rb4s4lbpf98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
